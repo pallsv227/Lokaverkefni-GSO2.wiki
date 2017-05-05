@@ -6,8 +6,11 @@ CREATE DATABASE 1310932179_Lokaverkefni
 CREATE TABLE Tegund
 (
 ID int AUTO_INCREMENT,
+
 Nafn VARCHAR(255) PRIMARY KEY not null,
+
 key (id)
+
 );
 
 CREATE TABLE Flokkur
