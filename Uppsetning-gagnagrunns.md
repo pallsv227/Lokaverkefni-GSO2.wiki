@@ -1,7 +1,54 @@
 # **Verkáætlun**
 
 ## Efnisöflun
+Við tókum Hip-Hop, Rock, POP, Electro og Indie lagtegundir.
 
+Útgefendurnir eru: Sumerian Regords, Red Hill og Interscope
+
+Hverjir við tókum:
+
+### Eminem - Solo artist
+
+albúm:
+
+Recovery
+
+Encore
+
+### System of a Down - Hljómsveit
+
+albúm:
+
+Mezmerize
+
+Toxicity
+
+### Katy Perry - Solo Artist
+
+Prism
+
+lög:
+
+
+### Skrillex - DJ
+
+Scary Monsters and Nice Sprites
+
+lög:
+
+Rock and Roll
+
+All I Ask Of You
+
+### of Monsters and Men - Hljómsveit
+
+My Head is an Animal
+
+lög:
+
+The King and The Lionheart
+
+Little Talks
 
 ## Uppsetning 
 CREATE DATABASE 1310932179_Lokaverkefni
