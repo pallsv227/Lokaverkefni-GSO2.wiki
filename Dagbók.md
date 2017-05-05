@@ -4,6 +4,8 @@ Bryngeir og Páll mættu.
 
 og erum að reyna að átta okkur á þessu verkefni.
 
+Bryngeir hannaði vennslmyndina og Páll teiknaði hana.
+
 **28.04.**
 
 Páll mætti.
