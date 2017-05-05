@@ -15,6 +15,16 @@ Recovery
 
 Encore
 
+Lög:
+
+Not Afraid
+
+Love The Way You Lie
+
+Ass Like That
+
+Just Lose It
+
 ### System of a Down - Hljómsveit
 
 albúm:
@@ -23,12 +33,25 @@ Mezmerize
 
 Toxicity
 
+lög:
+
+Violent Pornography
+
+Cigaro
+
+Chop Suey!
+
+Arials
+
 ### Katy Perry - Solo Artist
 
 Prism
 
 lög:
 
+Love me
+
+Double Rainbow
 
 ### Skrillex - DJ
 
