@@ -99,3 +99,78 @@ Diskur VARCHAR(255),
 FOREIGN KEY (Diskur) REFERENCES Diskur(Nafn)
 
 );
+
+insert into Tegund(Nafn)
+
+VALUES('Hiphop'),
+
+('Rock'),
+
+('Pop'),
+
+('Electro'),
+
+('Indie');
+
+
+insert into Flokkur(Nafn)
+
+VALUES('Hljómsveit'),
+
+('DJ'),
+
+('Solo Artist');
+
+
+insert into Útgefandi(Nafn)
+
+VALUES('Sumerian Records'),
+
+('Red Hill'),
+
+('Interscope');
+
+
+insert into Flytjandi(Nafn,stofndagur,Starfslok,Flokkur_Flytjanda)
+
+VALUES('Eminem',1996,NULL,'Solo Artist'),
+
+('System Of A Down',1994,NULL,'Hljómsveit'),
+
+('Katy Perry',2001,NULL,'Solo Artist'),
+
+('Skrillex',2004,NULL,'DJ'),
+
+('Of Monsters And Men',2010,NULL,'Hljómsveit');
+
+
+insert into Diskur(Nafn,Útgáfuár,Disk_Tegund,Flytjandi_disks,Útgefandi_disks)
+
+VALUES('Toxicity',2001,'Rock','System Of A Down','Sumerian Records'),
+
+('Prism',2013,'Pop','Katy Perry','Sumerian Records'),
+
+('Scary Monsters And Nice Sprites',2013,'Electro','Skrillex','Red Hill'),
+
+('My Head Is An Animal',2011,'Indie','Of Monsters And Men','Red Hill'),
+
+('Recovery',2010,'Hiphop','Eminem','Interscope'),
+
+('Encore',2004,'Hiphop','Eminem','Interscope'),
+
+('Mezmerize',2005,'Rock','System Of A Down','Sumerian Records');
+
+
+insert into Lag(Nafn,Lengd, Diskur)
+
+VALUES('Little Talks',4.26,'My Head Is An Animal'),
+
+('The King And The Lionheart',4.32,'My Head Is An Animal'),
+
+('Chop Suey!',3.30,'Toxicity'),
+
+('Arials',6.11,'Toxicity'),
+
+('Not Afraid',4.10,'Recovery'),
+
+('Love The Way You Lie',4.15,'Recovery'),
