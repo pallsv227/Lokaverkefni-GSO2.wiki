@@ -1,22 +1,22 @@
-25.04.
+**25.04.**
 
 Bryngeir og Páll mættu.
 
 og erum að reyna að átta okkur á þessu verkefni.
 
-28.04.
+**28.04.**
 
 Páll mætti.
 
 Það gerðist ekki mikið í þessum tíma.
 
-02.05.
+**02.05.**
 
 Páll mætti.
 
 Hann fékk að fara fyrr, því að Bryngeir mætti ekki.
 
-05.05.
+**05.05.**
 
 Bryngeir og Páll mættu.
 
