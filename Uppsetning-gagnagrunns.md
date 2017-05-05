@@ -1,6 +1,6 @@
 # **Verkáætlun**
 
-##Uppsetning 
+## Uppsetning 
 CREATE DATABASE 1310932179_Lokaverkefni
 
 CREATE TABLE Tegund
