@@ -27,3 +27,5 @@ Bryngeir fór að leita af efni fyrir að setja inn á gagnagrunninn og
 Páll fór að vinna á Github síðunni.
 
 Báðir settu upp gagnagrunninn inná tsuts.tskoli.is/myphpadmin
+
+við unnum líka á hverjum degi í íbúðinni hjá Páli
