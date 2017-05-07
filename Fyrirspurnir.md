@@ -20,8 +20,6 @@ k)
 
 l)
 
-WHERE Nafn LIKE '%s%'
-
 SELECT Nafn
 
 FROM Lag
